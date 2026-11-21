@@ -1,0 +1,17 @@
+# build output (leading slash = only at the project root)
+/out/
+/bin/
+*.class
+
+# runtime data created when the app runs (NOT src/data, which is code)
+/data/
+
+# IDE personal settings (.project, .classpath and the two shared .settings files ARE committed)
+/.settings/*
+!/.settings/org.eclipse.core.resources.prefs
+!/.settings/org.eclipse.jdt.core.prefs
+.metadata/
+.idea/
+*.iml
+.vscode/
+nbproject/
